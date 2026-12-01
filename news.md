@@ -6,6 +6,10 @@
 - **December 2026.** Bruno Nicenboim and Giovanni Cassani are co-organising the
   [Computational Psycholinguistics Meeting 2026](https://cpl2026.sites.uu.nl/),
   2–4 December at Utrecht University.
+- **November 2026.** Chiara Manna has posted a new preprint,
+  [From Gender Priors to Contextual Disambiguation in MT: Causal Evidence of
+  Gender Encoding in Attention Heads](https://arxiv.org/abs/2611.38802), with
+  Hosein Mohebbi, Eva Vanmassenhove, Frédéric Blain and Afra Alishahi.
 - **November 2026.** [In-Context Learning in Speech Language Models: Analyzing
   the Role of Acoustic Features, Linguistic Structure, and Induction
   Heads](https://arxiv.org/abs/2604.06356) by Charlotte Pouw, Hosein Mohebbi,
