@@ -26,9 +26,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20260917-fd976a49@tcsai.github.io
-DTSTAMP:20261007T145756Z
-LAST-MODIFIED:20261007T145756Z
-SEQUENCE:1
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Seminar: Gaofei Shen – Representational Differences Explanations 
@@ -48,14 +48,16 @@ DESCRIPTION:Representational similarity analysis tells us whether two space
  ome of these automatically discovered clusters do not correspond to any la
  bel in that inventory. To address this\, we are attempting to use an LLM-a
  ssisted method to help label the clusters with statistical cross-checks.\n
- \nhttps://tcsai.github.io/language-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ \nhttps://tcsai.github.io/language-computation/seminar.html#2026-09-17-gao
+ fei-shen
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-09-17-ga
+ ofei-shen
 END:VEVENT
 BEGIN:VEVENT
 UID:20261008-50a6fc78@tcsai.github.io
-DTSTAMP:20261007T145756Z
-LAST-MODIFIED:20261007T145756Z
-SEQUENCE:1
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Amsterdam:20261008T123000
 DTEND;TZID=Europe/Amsterdam:20261008T133000
 SUMMARY:Seminar: Hosein Mohebbi – Efficient and Interpretable Models of S
@@ -73,14 +75,16 @@ DESCRIPTION:This talk explores adaptive compute for audio context compressi
  ly outperforms static baselines like LayerDrop and Distillation\, maintain
  ing or even improving original model performance\, while eliminating 50–
  70% of candidate frames and yielding significant inference speedups.\n\nht
- tps://tcsai.github.io/language-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ tps://tcsai.github.io/language-computation/seminar.html#2026-10-08-hosein-
+ mohebbi
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-10-08-ho
+ sein-mohebbi
 END:VEVENT
 BEGIN:VEVENT
 UID:20261029-b2dbd4f2@tcsai.github.io
-DTSTAMP:20261007T145756Z
-LAST-MODIFIED:20261007T145756Z
-SEQUENCE:1
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Amsterdam:20261029T123000
 DTEND;TZID=Europe/Amsterdam:20261029T133000
 SUMMARY:Seminar: Bruno Nicenboim – All models are wrong\, and so is model
@@ -115,14 +119,15 @@ DESCRIPTION:A central goal of cognitive science\, and of any field that for
   comparison as a diagnostic tool: separating core from peripheral assumpti
  ons\, choosing informative data and severe tests\, and building shared ben
  chmarks so that evidence accumulates across studies.\n\nhttps://tcsai.gith
- ub.io/language-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ ub.io/language-computation/seminar.html#2026-10-29-bruno-nicenboim
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-10-29-br
+ uno-nicenboim
 END:VEVENT
 BEGIN:VEVENT
 UID:20261112-c350b275@tcsai.github.io
-DTSTAMP:20261026T160915Z
-LAST-MODIFIED:20261026T160915Z
-SEQUENCE:2
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Amsterdam:20261112T124500
 DTEND;TZID=Europe/Amsterdam:20261112T134500
 SUMMARY:Seminar: Sara Østergaard – Defining a continuous measure of sema
@@ -145,14 +150,15 @@ DESCRIPTION:Online reading comprehension relies on the continuous integrati
   we validated and explored embedding-based implementations of semantic ass
  ociation. The results of the study highlight the complexity of defining se
  mantic association from embeddings.\n\nhttps://tcsai.github.io/language-co
- mputation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ mputation/seminar.html#2026-11-12-sara-ostergaard
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-11-12-sa
+ ra-ostergaard
 END:VEVENT
 BEGIN:VEVENT
 UID:20261126-f0b7be34@tcsai.github.io
-DTSTAMP:20261112T144350Z
-LAST-MODIFIED:20261112T144350Z
-SEQUENCE:2
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Amsterdam:20261126T123000
 DTEND;TZID=Europe/Amsterdam:20261126T133000
 SUMMARY:Seminar: Thomas Lieber – The Pros of using PAMMs: From Reaction T
@@ -171,14 +177,15 @@ DESCRIPTION:Reaction times are widely studied in psycholinguistics\, typica
  entional approaches.\n\nMy end goal with this is to write a tutorial to pr
  ovide practical guidance on data preparation\, model fitting\, evaluation\
  , and interpretation to facilitate broader adoption of PAMMs.\n\nhttps://t
- csai.github.io/language-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ csai.github.io/language-computation/seminar.html#2026-11-26-thomas-lieber
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-11-26-th
+ omas-lieber
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210-2829a3e9@tcsai.github.io
-DTSTAMP:20261007T145756Z
-LAST-MODIFIED:20261007T145756Z
-SEQUENCE:1
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Amsterdam:20261210T123000
 DTEND;TZID=Europe/Amsterdam:20261210T133000
 SUMMARY:Seminar: Grzegorz Chrupała – The rise and evolution of a referen
@@ -204,21 +211,24 @@ DESCRIPTION:Communication typically relies on a shared code\, and any chang
  se factors\, the transition proceeds reliably and without a breakdown of c
  ommunication. Outside that confluence it remains possible\, though rarer\,
   across a much wider range of settings.\n\nhttps://tcsai.github.io/languag
- e-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+ e-computation/seminar.html#2026-12-10-grzegorz-chrupala
+URL:https://tcsai.github.io/language-computation/seminar.html#2026-12-10-gr
+ zegorz-chrupala
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-413b4e9d@tcsai.github.io
-DTSTAMP:20261008T164303Z
-LAST-MODIFIED:20261008T164303Z
-SEQUENCE:1
+DTSTAMP:20261207T132226Z
+LAST-MODIFIED:20261207T132226Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Amsterdam:20270121T123000
 DTEND;TZID=Europe/Amsterdam:20270121T133000
 SUMMARY:Seminar: Albert Gatt – How do VLMs reason about relations? Mechan
  istic explorations of spatial and temporal reasoning in vision-language mo
  dels.
 LOCATION:D 152 A\, Tilburg University
-DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html
-URL:https://tcsai.github.io/language-computation/seminar.html
+DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
+ 01-21-albert-gatt
+URL:https://tcsai.github.io/language-computation/seminar.html#2027-01-21-al
+ bert-gatt
 END:VEVENT
 END:VCALENDAR
