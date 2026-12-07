@@ -14,7 +14,9 @@ section below.
 - The members of the unit are the people listed in `people.md`.
 - Libby Lepp is listed as "Libby" on People but publishes as Lisa Lepp. In
   author lists, use names as printed on the paper.
-- Seminar talks are listed in `schedule.md`.
+- Seminar talks are listed in `schedule.md`. Link to a talk as
+  `seminar.md#YYYY-MM-DD-firstname-surname` (date and speaker, lowercase,
+  without accents).
 - `seminar.ics` is generated from `schedule.md` by a GitHub Action. Don't edit it.
 
 ### Publications (`publications.md`)

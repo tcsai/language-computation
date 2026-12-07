@@ -5,7 +5,8 @@ Write dates as YYYY-MM-DD. The order of the blocks does not matter: the page
 lists upcoming talks first and moves each talk to the past ones once its end
 time (Amsterdam time) has passed. Time (e.g. 12:30-13:30) and Room are optional. Title and
 Abstract can stay empty until known; an abstract can run over several lines,
-with a blank line between paragraphs.
+with a blank line between paragraphs. Each talk's link on the page is made
+from its Date and Speaker.
 
 Date: 2027-01-21
 Time: 12:30-13:30

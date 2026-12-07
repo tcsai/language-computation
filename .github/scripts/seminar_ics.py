@@ -5,12 +5,13 @@ The file is only rewritten when a talk changed, so repeated runs do not
 produce new commits. A changed talk gets a higher SEQUENCE and a new
 LAST-MODIFIED, which tells subscribed calendars to update it. Times are Dutch
 local time; a talk without a time is an all-day event, and one without an end
-time lasts an hour.
+time lasts an hour. Each event links to its talk on the Seminar page.
 """
 
 import datetime
 import hashlib
 import re
+import unicodedata
 from pathlib import Path
 
 SCHEDULE = Path("schedule.md")
@@ -76,6 +77,28 @@ def one_line(s):
 
 def paragraphs(s):
     return [one_line(p) for p in re.split(r"\n\s*\n", (s or "").strip()) if one_line(p)]
+
+
+# Letters that lose their accent but have no plain form in Unicode.
+LETTERS = str.maketrans({"ł": "l", "ø": "o", "đ": "d", "ð": "d", "þ": "th",
+                         "æ": "ae", "œ": "oe", "ß": "ss", "ı": "i"})
+
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", one_line(s).lower())
+    s = "".join(ch for ch in s if not unicodedata.combining(ch)).translate(LETTERS)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def talk_ids(talks):
+    """The talks' anchors on the Seminar page, <date>-<speaker>, made as in
+    assets/js/seminar.js: keep the two the same."""
+    ids, seen = [], {}
+    for talk in talks:
+        base = "-".join(filter(None, [talk["date"].isoformat(), slug(talk.get("speaker"))]))
+        seen[base] = seen.get(base, 0) + 1
+        ids.append(base if seen[base] == 1 else f"{base}-{seen[base]}")
+    return ids
 
 
 def text(s):
@@ -154,8 +177,8 @@ def calendar(talks, page, now, previous):
              # Ask calendar apps to check for changes every hour (Apple and
              # Outlook follow this; Google Calendar refreshes on its own schedule).
              "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"] + TIMEZONE
-    for talk in talks:
-        ev = event(talk, page)
+    for talk, anchor in zip(talks, talk_ids(talks)):
+        ev = event(talk, page + "#" + anchor)
         uid = ev[1].partition(":")[2]
         content = "\n".join(ev[1:-1])
         old_content, seq, modified = previous.get(uid, (None, -1, None))
