@@ -47,6 +47,11 @@ past talks, so a talk moves to *Past* by itself once its end time (Amsterdam tim
 Action (`.github/workflows/seminar-calendar.yml`) turns `schedule.md` into
 `seminar.ics` on every change, so people can subscribe to the talks in their
 calendar; don't edit `seminar.ics` by hand. Times are Dutch local time.
+Each talk has its own link, made from its date and speaker (e.g.
+`seminar.html#2026-10-08-hosein-mohebbi`), which its *Copy link* button
+copies and its calendar entry points to. The link stays the same when the
+title or abstract change or the talk moves to *Past*; if the speaker's name is
+corrected, old links still work as long as there is only one talk that day.
 
 **Monthly update:** on the 1st of each month a scheduled Claude agent looks for
 new publications and news by members and opens a pull request for review.
