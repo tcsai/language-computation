@@ -231,4 +231,32 @@ DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
 URL:https://tcsai.github.io/language-computation/seminar.html#2027-01-21-al
  bert-gatt
 END:VEVENT
+BEGIN:VEVENT
+UID:20270204-a6303a49@tcsai.github.io
+DTSTAMP:20261208T100150Z
+LAST-MODIFIED:20261208T100150Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270204T123000
+DTEND;TZID=Europe/Amsterdam:20270204T133000
+SUMMARY:Seminar: TBD – TBD
+LOCATION:D 152 A\, Tilburg University
+DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
+ 02-04-tbd
+URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-04-tb
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:20270218-a6303a49@tcsai.github.io
+DTSTAMP:20261208T100150Z
+LAST-MODIFIED:20261208T100150Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270218T123000
+DTEND;TZID=Europe/Amsterdam:20270218T133000
+SUMMARY:Seminar: TBD – TBD
+LOCATION:D 152 A\, Tilburg University
+DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
+ 02-18-tbd
+URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-18-tb
+ d
+END:VEVENT
 END:VCALENDAR
