@@ -8,6 +8,22 @@ Abstract can stay empty until known; an abstract can run over several lines,
 with a blank line between paragraphs. Each talk's link on the page is made
 from its Date and Speaker.
 
+Date: 2027-02-18
+Time: 12:30-13:30
+Room: D 152 A
+Speaker: TBD
+Title: TBD
+Abstract: 
+
+
+Date: 2027-02-04
+Time: 12:30-13:30
+Room: D 152 A
+Speaker: TBD
+Title: TBD
+Abstract: 
+
+
 Date: 2027-01-21
 Time: 12:30-13:30
 Room: D 152 A
