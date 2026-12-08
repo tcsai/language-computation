@@ -11,7 +11,7 @@ from its Date and Speaker.
 Date: 2027-02-18
 Time: 12:30-13:30
 Room: D 152 A
-Speaker: TBD
+Speaker: Eleonore Smalle
 Title: TBD
 Abstract: 
 
