@@ -246,17 +246,17 @@ URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-04-tb
  d
 END:VEVENT
 BEGIN:VEVENT
-UID:20270218-a6303a49@tcsai.github.io
-DTSTAMP:20261208T100150Z
-LAST-MODIFIED:20261208T100150Z
+UID:20270218-196388fe@tcsai.github.io
+DTSTAMP:20261208T115359Z
+LAST-MODIFIED:20261208T115359Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Amsterdam:20270218T123000
 DTEND;TZID=Europe/Amsterdam:20270218T133000
-SUMMARY:Seminar: TBD – TBD
+SUMMARY:Seminar: Eleonore Smalle – TBD
 LOCATION:D 152 A\, Tilburg University
 DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
- 02-18-tbd
-URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-18-tb
- d
+ 02-18-eleonore-smalle
+URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-18-el
+ eonore-smalle
 END:VEVENT
 END:VCALENDAR
