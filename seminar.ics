@@ -218,17 +218,34 @@ URL:https://tcsai.github.io/language-computation/seminar.html#2026-12-10-gr
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-413b4e9d@tcsai.github.io
-DTSTAMP:20261207T132226Z
-LAST-MODIFIED:20261207T132226Z
-SEQUENCE:2
+DTSTAMP:20261210T182604Z
+LAST-MODIFIED:20261210T182604Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Amsterdam:20270121T123000
 DTEND;TZID=Europe/Amsterdam:20270121T133000
-SUMMARY:Seminar: Albert Gatt – How do VLMs reason about relations? Mechan
- istic explorations of spatial and temporal reasoning in vision-language mo
- dels.
+SUMMARY:Seminar: Albert Gatt – Reasoning about relations in visual and te
+ xtual modalities
 LOCATION:D 152 A\, Tilburg University
-DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
- 01-21-albert-gatt
+DESCRIPTION:How do models reason about relations?\n\nConsider a simple spat
+ ial reasoning task\, where a language model\, or a vision-language model\,
+  has to answer a question like Is the cat on the chair? What computations 
+ does the model perform based on the input and the query? Does it make a di
+ fference if the input is provided as an image (say\, a photograph showing 
+ a cat and a chair) or a textual description?\n\nIn this talk\, I will disc
+ uss some recent research in which we use mechanistic interpretability tech
+ niques\, relying on diagnostic classifiers and causal interventions\, to i
+ dentify the processes and failure modes underlying spatial reasoning. We s
+ how that models perform two separable tasks\, namely: to identify the refe
+ rents involved\, and then to map them to the role of figure or ground\, de
+ pending on the way the query is phrased.\n\nWhile much of the discussion w
+ ill centre on spatial reasoning\, I will also discuss some parallels in th
+ e temporal domain\, where the evidence comes from videos depicting simple 
+ events\, and the relations in question are ones of precedence (before/afte
+ r). Here\, we show that the ease with which models are able to separate ev
+ ents\, in order to reason about their temporal order\, depends on many fac
+ tors\, but especially the temporal separability of the events in time.\n\n
+ https://tcsai.github.io/language-computation/seminar.html#2027-01-21-alber
+ t-gatt
 URL:https://tcsai.github.io/language-computation/seminar.html#2027-01-21-al
  bert-gatt
 END:VEVENT
