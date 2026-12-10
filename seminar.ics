@@ -183,9 +183,9 @@ URL:https://tcsai.github.io/language-computation/seminar.html#2026-11-26-th
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210-2829a3e9@tcsai.github.io
-DTSTAMP:20261207T132226Z
-LAST-MODIFIED:20261207T132226Z
-SEQUENCE:2
+DTSTAMP:20261210T092802Z
+LAST-MODIFIED:20261210T092802Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Amsterdam:20261210T123000
 DTEND;TZID=Europe/Amsterdam:20261210T133000
 SUMMARY:Seminar: Grzegorz Chrupała – The rise and evolution of a referen
@@ -210,8 +210,9 @@ DESCRIPTION:Communication typically relies on a shared code\, and any chang
  r role when the mutation scale is low. Given a favorable confluence of the
  se factors\, the transition proceeds reliably and without a breakdown of c
  ommunication. Outside that confluence it remains possible\, though rarer\,
-  across a much wider range of settings.\n\nhttps://tcsai.github.io/languag
- e-computation/seminar.html#2026-12-10-grzegorz-chrupala
+  across a much wider range of settings. Preprint: https://arxiv.org/abs/26
+ 08.25779\n\nhttps://tcsai.github.io/language-computation/seminar.html#2026
+ -12-10-grzegorz-chrupala
 URL:https://tcsai.github.io/language-computation/seminar.html#2026-12-10-gr
  zegorz-chrupala
 END:VEVENT
