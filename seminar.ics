@@ -248,15 +248,38 @@ URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-04-tb
 END:VEVENT
 BEGIN:VEVENT
 UID:20270218-196388fe@tcsai.github.io
-DTSTAMP:20261208T115359Z
-LAST-MODIFIED:20261208T115359Z
-SEQUENCE:0
+DTSTAMP:20261210T103023Z
+LAST-MODIFIED:20261210T103023Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Amsterdam:20270218T123000
 DTEND;TZID=Europe/Amsterdam:20270218T133000
-SUMMARY:Seminar: Eleonore Smalle – TBD
+SUMMARY:Seminar: Eleonore Smalle – The Neurocognitive and Affective Found
+ ation of Individual Variability in Language Development
 LOCATION:D 152 A\, Tilburg University
-DESCRIPTION:https://tcsai.github.io/language-computation/seminar.html#2027-
- 02-18-eleonore-smalle
+DESCRIPTION:Eleonore Smalle from the Department of Developmental Psychology
+  at TSB will outline the research agenda of her NWO Vidi project\, and pre
+ sent recent work that motivated the proposal. With this introduction she w
+ ould like to invite discussion with our colleagues and explore possible co
+ nnections and collaborations.\n\nLanguage is fundamental to communication\
+ , learning\, and social interaction\, shaping both everyday life and socie
+ ty more broadly. Although children typically acquire language more readily
+  than adults\, there are substantial individual differences in language le
+ arning across the lifespan. Some children experience delays in first-langu
+ age development\, whereas some adults become highly successful multilingua
+ l learners later in life. Understanding why language learning comes easily
+  to some individuals but is challenging for others is therefore a central 
+ question for developmental psychology\, cognitive neuroscience\, and educa
+ tion.\n\nThe Vidi project aims to address this question by developing a ne
+ w theory of spoken language learning that integrates often-overlooked sens
+ orimotor and emotional mechanisms into a unified neurocognitive framework.
+  The project focuses on implicit pattern detection during speech listening
+ \, i.e. statistical language learning\, an essential early step in spoken 
+ language acquisition. Specifically\, it investigates how individual differ
+ ences in higher cognitive functions\, speech–motor synchrony\, and intri
+ nsic reward responses to speech — such as feelings of pleasure during le
+ arning — together shape statistical language-learning outcomes and as su
+ ch may help explain language differences in daily life.\n\nhttps://tcsai.g
+ ithub.io/language-computation/seminar.html#2027-02-18-eleonore-smalle
 URL:https://tcsai.github.io/language-computation/seminar.html#2027-02-18-el
  eonore-smalle
 END:VEVENT
