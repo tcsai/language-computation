@@ -12,8 +12,13 @@ Date: 2027-02-18
 Time: 12:30-13:30
 Room: D 152 A
 Speaker: Eleonore Smalle
-Title: TBD
+Title: The Neurocognitive and Affective Foundation of Individual Variability in Language Development
 Abstract: 
+Eleonore Smalle from the Department of Developmental Psychology at TSB will outline the research agenda of her NWO Vidi project, and present recent work that motivated the proposal. With this introduction she would like to invite discussion with our colleagues and explore possible connections and collaborations.
+
+Language is fundamental to communication, learning, and social interaction, shaping both everyday life and society more broadly. Although children typically acquire language more readily than adults, there are substantial individual differences in language learning across the lifespan. Some children experience delays in first-language development, whereas some adults become highly successful multilingual learners later in life. Understanding why language learning comes easily to some individuals but is challenging for others is therefore a central question for developmental psychology, cognitive neuroscience, and education.
+
+The Vidi project aims to address this question by developing a new theory of spoken language learning that integrates often-overlooked sensorimotor and emotional mechanisms into a unified neurocognitive framework. The project focuses on implicit pattern detection during speech listening, i.e. statistical language learning, an essential early step in spoken language acquisition. Specifically, it investigates how individual differences in higher cognitive functions, speech–motor synchrony, and intrinsic reward responses to speech — such as feelings of pleasure during learning — together shape statistical language-learning outcomes and as such may help explain language differences in daily life. 
 
 
 Date: 2027-02-04
