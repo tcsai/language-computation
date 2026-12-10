@@ -33,8 +33,29 @@ Date: 2027-01-21
 Time: 12:30-13:30
 Room: D 152 A
 Speaker: Albert Gatt
-Title: How do VLMs reason about relations? Mechanistic explorations of spatial and temporal reasoning in vision-language models.
-Abstract: 
+Title: Reasoning about relations in visual and textual modalities
+Abstract: How do models reason about relations?
+
+Consider a simple spatial reasoning task, where a language model, or a
+vision-language model, has to answer a question like Is the cat on the chair?
+What computations does the model perform based on the input and the query?
+Does it make a difference if the input is provided as an image (say, a
+photograph showing a cat and a chair) or a textual description?
+
+In this talk, I will discuss some recent research in which we use mechanistic
+interpretability techniques, relying on diagnostic classifiers and causal
+interventions, to identify the processes and failure modes underlying spatial
+reasoning. We show that models perform two separable tasks, namely: to
+identify the referents involved, and then to map them to the role of figure
+or ground, depending on the way the query is phrased.
+
+While much of the discussion will centre on spatial reasoning, I will also
+discuss some parallels in the temporal domain, where the evidence comes from
+videos depicting simple events, and the relations in question are ones of
+precedence (before/after). Here, we show that the ease with which models are
+able to separate events, in order to reason about their temporal order,
+depends on many factors, but especially the temporal separability of the
+events in time.
 
 Date: 2026-09-17
 Speaker: Gaofei Shen
