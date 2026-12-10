@@ -24,9 +24,9 @@ The Vidi project aims to address this question by developing a new theory of spo
 Date: 2027-02-04
 Time: 12:30-13:30
 Room: D 152 A
-Speaker: TBD
-Title: TBD
-Abstract: 
+Speaker: Dr. Myrthe Faber
+Title: From Words to Worlds: Mental Simulation During Reading
+Abstract: Reading involves more than processing words; it allows us to mentally construct and experience the worlds described in a text. This talk explores mental simulation during reading, focusing on how readers use sensory, perceptual, and motor information to create mental representations of textual content, and how that influences their engagement (and disengagement) during reading. 
 
 
 Date: 2027-01-21
