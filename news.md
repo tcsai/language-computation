@@ -1,5 +1,10 @@
 # News
 
+- **December 2026.** [Watch out for the compass: High sensorimotor similarity to
+  predictable words in context slows down
+  reading](https://doi.org/10.31234/v7pmj) by Sasha Kenjeeva, Afra Alishahi,
+  Giovanni Cassani and Noortje Venhuizen has been accepted to the Journal of
+  Experimental Psychology: Learning, Memory, and Cognition.
 - **December 2026.** Grzegorz Chrupała gives a keynote at the
   [XAI-NL meet-up](https://sites.google.com/view/xai-nl/schedule) on
   explainable AI, 3 December in Amsterdam.
